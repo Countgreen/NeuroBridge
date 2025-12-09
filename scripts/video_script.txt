@@ -1,0 +1,21 @@
+
+NeuroBridge – 60s Pitch Video Script
+
+[Opening – 5s]
+"Imagine being unable to speak… but having so much to say. Millions of non-verbal children face this reality every day."
+
+[Problem – 10s]
+"They struggle to express emotions, needs, and academic responses, leading to isolation and missed learning opportunities."
+
+[Solution – 10s]
+"Introducing NeuroBridge — an AI-powered platform that gives non-verbal children a voice."
+
+[How it Works – 20s]
+"NeuroBridge uses computer vision to interpret gestures, facial expressions, and eye movements, converting them into speech or text in real time. Our symbol-based board and predictive AI speed up communication while emotion detection provides context to caregivers."
+
+[Impact – 10s]
+"This enables independence, classroom inclusion, and better therapy outcomes."
+
+[Closing – 5s]
+"NeuroBridge — bridging silence and expression. Built by Team PLAN B_ for Cube X Ideathon 2K25."
+

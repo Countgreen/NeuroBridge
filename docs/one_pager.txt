@@ -1,0 +1,21 @@
+
+NeuroBridge — One Page Summary
+
+Problem:
+Millions of non-verbal children are isolated from education and social interaction.
+
+Solution:
+AI-driven gesture, facial and eye movement interpretation -> speech/text.
+
+Key Features:
+- Gesture-to-speech
+- Emotion detection
+- Symbol communication board
+- Predictive AI engine
+- Personalization & analytics
+
+Team:
+PLAN B_
+
+Stage:
+Ideation Stage – MVP planned for Cube X Ideathon 2K25
